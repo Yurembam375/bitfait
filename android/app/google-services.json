@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "926404231202",
+    "project_id": "bitfiat",
+    "storage_bucket": "bitfiat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:926404231202:android:b1dd481204be2cfc8fca7b",
+        "android_client_info": {
+          "package_name": "com.bitfiat.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDg-w5GcvYKG6NQKvyMBSSV05yEN8XsCbM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:926404231202:android:360e17a7e955ce138fca7b",
+        "android_client_info": {
+          "package_name": "com.example.bitfiat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDg-w5GcvYKG6NQKvyMBSSV05yEN8XsCbM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
